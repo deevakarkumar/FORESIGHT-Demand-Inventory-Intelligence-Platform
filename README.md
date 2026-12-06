@@ -1,6 +1,6 @@
 # FORESIGHT — Demand & Inventory Intelligence Platform
 
-[![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.40+-FF4B4B.svg)](https://streamlit.io/)
 [![Live App](https://img.shields.io/badge/Live%20App-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://foresight-demand-inventory-intelligence-platform.streamlit.app/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg)](https://fastapi.tiangolo.com/)
@@ -127,11 +127,12 @@ Portfolio analysis of NorthBay Living's 200 catalog SKUs reveals:
 ## 🚀 Quickstart & Setup Guide
 
 ### 1. Prerequisites & Environment
-Ensure Python 3.12 or 3.13 is installed.
+Ensure Python 3.11+ is installed.
 
 ```powershell
-# Clone or navigate to the project directory
-cd "FORESIGHT-AI-Powered-Demand-Inventory-Intelligence-Platform-main"
+# Clone and navigate to the project directory
+git clone https://github.com/deevakarkumar/FORESIGHT-Demand-Inventory-Intelligence-Platform.git
+cd FORESIGHT-Demand-Inventory-Intelligence-Platform
 
 # Install dependencies
 pip install -r requirements.txt
