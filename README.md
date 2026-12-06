@@ -2,13 +2,15 @@
 
 [![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.40+-FF4B4B.svg)](https://streamlit.io/)
+[![Live App](https://img.shields.io/badge/Live%20App-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://foresight-demand-inventory-intelligence-platform.streamlit.app/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg)](https://fastapi.tiangolo.com/)
 [![Prophet](https://img.shields.io/badge/Prophet-1.1+-blueviolet.svg)](https://facebook.github.io/prophet/)
 [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%20%2F%20Neon-336791.svg)](https://neon.tech/)
 
 > **Client:** NorthBay Living (D2C Home & Lifestyle Brand)  
 > **Engagement:** Zidio Development · Data Science & Analytics Track · Project FORESIGHT  
-> **Deliver it like a consultant. Defend it like a scientist.**
+> **Deliver it like a consultant. Defend it like a scientist.**  
+> 🚀 **Live Dashboard:** [https://foresight-demand-inventory-intelligence-platform.streamlit.app/](https://foresight-demand-inventory-intelligence-platform.streamlit.app/)
 
 ---
 
@@ -23,6 +25,8 @@ NorthBay Living is a fast-growing direct-to-consumer home & lifestyle brand mana
 ---
 
 ## 📸 Platform Demo & Screenshots
+
+🌐 **Try the Live App:** [FORESIGHT Interactive Dashboard on Streamlit Cloud](https://foresight-demand-inventory-intelligence-platform.streamlit.app/) — click **"🧪 Run with Sample Test Data"** or download the sample files directly from the landing screen to explore the full pipeline.
 
 ### 1. Executive Action Center & Portfolio Health Overview
 ![Executive Action Center](screenshots/02_action_center_overview.png)
@@ -146,6 +150,7 @@ python main.py
 ```
 
 ### 4. Launch the Interactive Streamlit Dashboard
+Try the hosted version immediately at **[https://foresight-demand-inventory-intelligence-platform.streamlit.app/](https://foresight-demand-inventory-intelligence-platform.streamlit.app/)**, or run it locally:
 ```powershell
 python -m streamlit run app.py
 ```
